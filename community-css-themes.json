@@ -2930,4 +2930,11 @@
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
   }
-]
+  ,
+  {
+    "name": "Morandi Anime",
+    "author": "maxchoi528",
+    "repo": "maxchoi528/obsidian-morandi-anime",
+    "screenshot": "screenshot.png",
+    "modes": ["dark", "light"]
+  }]
